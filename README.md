@@ -3,7 +3,7 @@
 Marketing automation and AI specialist, based in Poland. I build the systems behind
 marketing: CRMs, automations and AI agents, so no lead waits and no lead gets lost.
 
-- **CRM & automation**: HighLevel (GoHighLevel), n8n (main tool), Make, webhooks, REST APIs
+- **CRM & automation**: HighLevel (GoHighLevel), HubSpot, n8n (main tool), Make, webhooks, REST APIs
 - **AI**: AI voice agents (ElevenLabs, Retell AI, Twilio), AI agents with human approval (Hermes Agent, MCP)
 - **Ads & tracking**: Meta Ads, Meta Pixel, Conversions API, GA4, Google Tag Manager
 
