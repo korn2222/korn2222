@@ -10,4 +10,4 @@ marketing: CRMs, automations and AI agents, so no lead waits and no lead gets lo
 I build software with AI-assisted development (Claude Code). Most of my work is private
 company code, so the public repos are few.
 
-Portfolio and CV: [korneliuszdobek.com](https://korneliuszdobek.com)
+Portfolio and CV: [korneliuszdobek.com](https://korneliuszdobek.com) · LinkedIn: [linkedin.com/in/korneliuszdobek](https://www.linkedin.com/in/korneliuszdobek)
