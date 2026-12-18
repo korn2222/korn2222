@@ -9,7 +9,11 @@ marketing: CRMs, automations and AI agents, so no lead waits and no lead gets lo
 
 I build software with AI-assisted development (Claude Code). Most of my work is private
 company code, so the public repos are few.
-Two of them are anonymised versions of production work: [n8n-workflows](https://github.com/korn2222/n8n-workflows)
-and an AI ops agent with human approval, [hermes-ops-agent](https://github.com/korn2222/hermes-ops-agent).
+Three of them are anonymised versions of production work:
+
+- [speed-to-lead-voice-agent](https://github.com/korn2222/speed-to-lead-voice-agent): AI voice agent that calls new leads within 5 seconds and books a call
+- [n8n-workflows](https://github.com/korn2222/n8n-workflows): lead-quality report, AI comment replies, error handling
+- [hermes-ops-agent](https://github.com/korn2222/hermes-ops-agent): AI ops agent that runs a fix only after human approval
+
 
 Portfolio and CV: [korneliuszdobek.com](https://korneliuszdobek.com) · LinkedIn: [linkedin.com/in/korneliuszdobek](https://www.linkedin.com/in/korneliuszdobek)
